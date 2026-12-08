@@ -30,9 +30,8 @@ class Adwityo:
 
 ## Now
 
-- **Link Net.** Machine learning engineer since April 2026: contract extraction, policy
-  question answering, market intelligence digests, and the monitoring and audit layer for
-  the AI projects on AWS.
+- **Link Net.** Machine learning engineer since April 2026, building LLM systems and
+  evaluating them.
 - **StreetVet.** Four connected applications in production, plus an Indonesian AI scribe and a
   differential diagnosis helper that are still being evaluated.
 - **IPB University.** Part-time research on where to grow livestock feed, now scaling from
@@ -64,27 +63,6 @@ notice an invented dose. In the ERP backend, **Voice Scribe** drafts SOAP notes 
 Indonesian speech for a vet to review, and **DDx Helper** ranks differential diagnoses with
 Bayesian likelihood ratios and flags red flags and contraindications. Both are implemented;
 their evaluation is in progress, so I do not quote accuracy numbers yet.
-
-## Selected work at Link Net
-
-| Project | What I built | How it was checked |
-| --- | --- | --- |
-| **Bright** | Contract extraction and billing reconciliation for Fiberco. Rewrote about 90% of an earlier system that turns scanned contracts into rules, prices, and formulas, each kept with its page and source quote. Unmatched items go to manual review. | Error rate on LLM-drafted audit questions fell from 37–39% to 4–10% over 12 development cycles on three contracts (development set). Removed an OCR correction step that added errors. |
-| **Thesa** | Bilingual question answering over company policies: 200 documents, 12,737 chunks, vision-language OCR, structure-aware chunking, hybrid search, reranking, cited answers. Now used by several business departments for OCR, text-to-SQL, and document queries: contradictions in legal documents, contract deadline reminders, and gaps between closing documents and contract transactions. | Three temperature-0 runs on 33 questions: an LLM judge flagged hallucinations in 0, 1, and 1 of 15 simple answers and 3 to 4 of 7 multi-part answers. Found a caching bug that had invalidated earlier prompt comparisons. |
-| **Nina** | Telco Flash and Enterprise Flash: a news, risk, and pricing intelligence pipeline that collects, summarizes, classifies, and sends personalized digests. | Articles that their source page cannot support are dropped. |
-| **Alice** | Proof of concept on synthetic data: an orchestrator with four agents for SQL, analytics, charts, and dashboard control. | Answers with no unsourced numbers rose from 65% to 100% of 20 scenarios in four rounds, partly from fixing the checker. |
-| **AI monitoring, optimization, and audit** | Governance and security for AI projects on CloudWatch and CloudTrail: a monitoring dashboard per AI project, unified governance and security dashboards across projects, and Bedrock resource tracking. | Pipelines and dashboards in use across AI projects. |
-
-<details>
-<summary><b>Other Link Net work</b></summary>
-
-- **Cable Check:** a vision-language prototype for cable inspection, with human review.
-- **MediaCO:** video metadata with Whisper, a pgvector recommender over 171 titles, and a
-  read-only text-to-SQL agent.
-- **Smart Dispatch:** PIC for data science and business analysis.
-- **GrabMap:** map services compared on 60 test cases.
-
-</details>
 
 ## Career
 
