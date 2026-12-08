@@ -40,8 +40,8 @@ class Adwityo:
 
 ## StreetVet
 
-StreetVet started as a way to get help to stray and injured animals faster. It is now four
-applications, each with its own Rust service, PostgreSQL schema, and Next.js frontend.
+StreetVet is four connected applications, each with its own Rust service, PostgreSQL schema,
+and Next.js frontend.
 
 | Application | What it does | Live |
 | --- | --- | --- |
@@ -55,7 +55,7 @@ flowchart LR
     B[Browser] --> F[Next.js server layer<br/>origin, session and CSRF checks]
     F --> S[Rust service<br/>axum + sqlx]
     S --> D[(PostgreSQL<br/>one schema per application)]
-    S -. HTTP and events .-> O[Other StreetVet services]
+    S -. HTTP and events .-> O[Other services]
 ```
 
 The browser only talks to its own application's server layer, and the ERP keeps each clinic's
@@ -89,20 +89,17 @@ their evaluation is in progress, so I do not quote accuracy numbers yet.
 ## Career
 
 ```mermaid
-gantt
-    dateFormat YYYY-MM
-    axisFormat %Y
-    section Industry
-    System Analyst intern, MSA Kargo        :2021-07, 2021-12
-    Android Engineer, Indofood             :2021-12, 2022-12
-    Back End Engineer, Indomobil Group     :2022-12, 2025-01
-    Data and AI Engineer, Insignia         :2025-01, 2026-05
-    ML Engineer, Link Net                  :active, 2026-04, 2026-12
-    section Own work and research
-    Founder, StreetVet ID                  :active, 2023-08, 2026-12
-    Researcher, IPB University             :active, 2025-05, 2026-12
-    section Education
-    S.Kom. Informatics, Itenas             :2018-08, 2022-09
+timeline
+    2018 : Informatics at Itenas, Bandung
+    2021 : System Analyst intern, MSA Kargo
+         : Android Engineer, Indofood
+    2022 : Back End Engineer, Indomobil Group
+         : S.Kom. with honors
+    2023 : Founded StreetVet ID
+    2025 : Data and AI Engineer, Insignia
+         : Researcher, IPB University
+    2026 : ML Engineer, Link Net
+         : NovaSRE, third place
 ```
 
 <details>
