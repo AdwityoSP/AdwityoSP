@@ -1,0 +1,54 @@
+name: Profile assets
+
+# Rebuilds the activity card and the contribution snake, and publishes
+# both to the `output` branch so that main only holds hand-written files.
+on:
+  schedule:
+    - cron: "0 17 * * *" # 00:00 WIB
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/**
+      - .github/workflows/profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Activity card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -I scripts/activity_card.py "${{ github.repository_owner }}" dist
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#1E7F76&color_dots=#e3ece9,#b9d9d3,#7cbfb5,#3f9c91,#1e7f76
+            dist/snake-dark.svg?palette=github-dark&color_snake=#F2B544&color_dots=#16343d,#1f5a59,#2f7f78,#4fb3a9,#9ee0d6
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+          commit_message: Update profile assets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
