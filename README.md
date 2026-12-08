@@ -8,6 +8,7 @@
   <a href="https://www.linkedin.com/in/adwityosp/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-adwityosp-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:adwityosp@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-adwityosp%40gmail.com-1E7F76?style=flat-square&logo=gmail&logoColor=white"></a>
   <a href="https://streetvet.id"><img alt="StreetVet" src="https://img.shields.io/badge/StreetVet-streetvet.id-12333D?style=flat-square&logo=rust&logoColor=white"></a>
+  <a href="#open-to-opportunities"><img alt="Open to work, volunteering and collaboration" src="https://img.shields.io/badge/Open%20to-work%2C%20volunteering%20and%20collaboration-B7791F?style=flat-square"></a>
 </p>
 
 I build LLM systems that read documents, answer questions with their sources, and hand
@@ -39,8 +40,7 @@ class Adwityo:
 
 ## StreetVet
 
-StreetVet is four connected applications, each with its own Rust service, PostgreSQL schema,
-and Next.js frontend.
+StreetVet is four connected applications for veterinary care in Indonesia.
 
 | Application | What it does | Live |
 | --- | --- | --- |
@@ -49,16 +49,7 @@ and Next.js frontend.
 | Clinic ERP | SOAP records, triage, pharmacy, finance, payroll, disease surveillance | [erp.streetvet.id](https://erp.streetvet.id) |
 | Learning platform | Courses, with a tutor that only quotes published material | [learning.streetvet.id](https://learning.streetvet.id) |
 
-```mermaid
-flowchart LR
-    B[Browser] --> F[Next.js server layer<br/>origin, session and CSRF checks]
-    F --> S[Rust service<br/>axum + sqlx]
-    S --> D[(PostgreSQL<br/>one schema per application)]
-    S -. HTTP and events .-> O[Other services]
-```
-
-The browser only talks to its own application's server layer, and the ERP keeps each clinic's
-data separate. The learning tutor only quotes published material, because a student may not
+The learning tutor only quotes published material, because a student may not
 notice an invented dose. In the ERP backend, **Voice Scribe** drafts SOAP notes from
 Indonesian speech for a vet to review, and **DDx Helper** ranks differential diagnoses with
 Bayesian likelihood ratios and flags red flags and contraindications. Both are implemented;
@@ -152,6 +143,21 @@ veterinary language accurately on very little compute.
    Hyperparameter Tuning in Pre-Trained Model CNN With MLP." *IEEE ICOSNIKOM*, 2022.
    [doi:10.1109/ICOSNIKOM56551.2022.10034878](https://doi.org/10.1109/ICOSNIKOM56551.2022.10034878)
 
+## Interests
+
+- **AI for veterinary medicine in Indonesian:** clinical notes drafted from speech, data
+  extracted from medical records with language models, and image analysis for pathology.
+- **Small, accurate clinical models:** a compact Indonesian model that understands clinical
+  veterinary language well while using as little compute as possible, so clinics can use
+  well-tested tools at low or no cost.
+- **Evaluating LLMs honestly:** test sets, LLM judges, human review, and knowing when a number
+  is not good enough to report.
+- **Monitoring and governing AI systems:** logging, audit trails, cost tracking, and security
+  for AI in production.
+- **Livestock and agriculture data:** feed, animal trials, and GIS for decisions about where and
+  what to grow.
+- **Animal welfare:** faster help for stray and injured animals.
+
 ## Tools I use
 
 <p>
@@ -187,6 +193,21 @@ veterinary language accurately on very little compute.
 - I work with AI coding agents every day under a written evidence contract. Nothing is marked
   done without evidence.
 
+## Open to opportunities
+
+I am open to:
+
+- **Work:** machine learning, AI, and backend engineering roles, full-time, contract, or
+  freelance, remote or in Indonesia.
+- **Volunteering:** animal welfare groups, veterinary and agricultural projects, and
+  nonprofits that need data or software help.
+- **Research:** collaborations on veterinary AI, Indonesian language models, LLM evaluation,
+  or livestock data.
+- **Anything else:** speaking, mentoring, hackathons, or a conversation about an idea.
+
+Email [adwityosp@gmail.com](mailto:adwityosp@gmail.com) or message me on
+[LinkedIn](https://www.linkedin.com/in/adwityosp/).
+
 ## Activity
 
 <picture>
@@ -207,7 +228,7 @@ lives in private repositories, so the counts include private contributions witho
 ---
 
 <p>
-  Want to talk about LLM evaluation or veterinary software? Write to
+  Work, volunteering, research, or just an idea to talk through: write to
   <a href="mailto:adwityosp@gmail.com">adwityosp@gmail.com</a> or message me on
   <a href="https://www.linkedin.com/in/adwityosp/">LinkedIn</a>.
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=AdwityoSP&style=flat-square&color=1E7F76&label=profile+views" align="right">
