@@ -1,21 +1,25 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Adwityo Sakti Purohita, machine learning engineer and founder of StreetVet, based in Bogor, Indonesia" src="assets/header-light.svg" width="100%">
+  <img alt="Adwityo Sakti Purohita, machine learning engineer, pet lover, and founder of StreetVet, based in Bogor, Indonesia" src="assets/header-light.svg" width="100%">
 </picture>
 
 <p>
   <a href="https://www.linkedin.com/in/adwityosp/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-adwityosp-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:adwityosp@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-adwityosp%40gmail.com-1E7F76?style=flat-square&logo=gmail&logoColor=white"></a>
   <a href="https://streetvet.id"><img alt="StreetVet" src="https://img.shields.io/badge/StreetVet-streetvet.id-12333D?style=flat-square&logo=rust&logoColor=white"></a>
+  <a href="#for-animals-and-the-people-who-care-for-them"><img alt="Focus: animal welfare" src="https://img.shields.io/badge/Focus-%F0%9F%90%BE%20animal%20welfare-7A4E9E?style=flat-square"></a>
   <a href="#open-to-opportunities"><img alt="Open to work, volunteering and collaboration" src="https://img.shields.io/badge/Open%20to-work%2C%20volunteering%20and%20collaboration-B7791F?style=flat-square"></a>
 </p>
 
 I build LLM systems that read documents, answer questions with their sources, and hand
 uncertain cases to a person. Then I measure them: test sets, LLM judges, and error analysis
-before any number goes into a report. I have worked as a backend and data engineer since 2022,
-and I run StreetVet, a set of web applications for veterinary clinics and stray animal
-rescue in Indonesia.
+before any number goes into a report. I have worked as a backend and data engineer since 2022.
+
+I am also a pet lover, and animal welfare is where I spend most of my own time. I run
+StreetVet, a set of web applications for stray animal rescue and veterinary clinics in
+Indonesia, built for the vets, veterinary paramedics, rescuers, and owners who look after
+animals every day.
 
 ```python
 class Adwityo:
@@ -26,6 +30,9 @@ class Adwityo:
                   "vision-language pipelines", "AI monitoring on AWS"]
     research   = ["AI for veterinary medicine in Indonesian", "livestock feed and GIS"]
     languages  = {"Indonesian": "native", "English": "TOEFL prediction 587"}
+    loves      = ["pets", "animal welfare"]
+    builds_for = ["veterinarians", "veterinary paramedics", "clinic staff",
+                  "animal rescuers", "pet owners", "veterinary students"]
     rule       = "Nothing is marked done without evidence."
 ```
 
@@ -37,6 +44,25 @@ class Adwityo:
   differential diagnosis helper that are still being evaluated.
 - **IPB University.** Part-time research on where to grow livestock feed, now scaling from
   27 regencies and cities in West Java to all 514 in Indonesia.
+
+## For animals and the people who care for them
+
+Animals get better care when everyone around them has good tools: the person who finds a
+stray on the street, the vet and the paramedic at the clinic, the pharmacy and the lab, and
+the owner at home. My goal is software that small clinics and rescuers in Indonesia can use
+in their own language, at low or no cost.
+
+| Who | What I build for them |
+| --- | --- |
+| 🐕 Animal rescuers and the public | A site to report stray or injured animals ([streetvet.id](https://streetvet.id)) |
+| 🩺 Veterinarians | SOAP records, Voice Scribe to draft notes from Indonesian speech, and DDx Helper for differential diagnoses |
+| 🚑 Veterinary paramedics and nurses | Triage and patient records in the clinic ERP |
+| 💊 Pharmacy and clinic staff | Pharmacy, finance, and payroll in the same ERP |
+| 🔬 Veterinary laboratories | A laboratory service website for Inovet Bioscience Indonesia |
+| 🎓 Veterinary students | Courses on [learning.streetvet.id](https://learning.streetvet.id), with a tutor that only quotes published material |
+| 🏠 Pet owners | A portal for their pets ([portal.streetvet.id](https://portal.streetvet.id)) and websites for clinics such as Queen's Petcare and Clinic |
+| 🐄 Livestock | Research at IPB University on feed, eggshell quality, and post-transport stress in buffalo |
+| 🌏 Public health | Disease surveillance in the clinic ERP |
 
 ## StreetVet
 
@@ -145,6 +171,8 @@ veterinary language accurately on very little compute.
 
 ## Interests
 
+- **Animal welfare:** faster help for stray and injured animals, and better tools for the vets,
+  veterinary paramedics, and volunteers who care for them.
 - **AI for veterinary medicine in Indonesian:** clinical notes drafted from speech, data
   extracted from medical records with language models, and image analysis for pathology.
 - **Small, accurate clinical models:** a compact Indonesian model that understands clinical
@@ -156,7 +184,6 @@ veterinary language accurately on very little compute.
   for AI in production.
 - **Livestock and agriculture data:** feed, animal trials, and GIS for decisions about where and
   what to grow.
-- **Animal welfare:** faster help for stray and injured animals.
 
 ## Tools I use
 
@@ -199,8 +226,8 @@ I am open to:
 
 - **Work:** machine learning, AI, and backend engineering roles, full-time, contract, or
   freelance, remote or in Indonesia.
-- **Volunteering:** animal welfare groups, veterinary and agricultural projects, and
-  nonprofits that need data or software help.
+- **Volunteering:** animal shelters, rescue groups, veterinary clinics, animal welfare
+  organizations, and veterinary or agricultural projects that need data or software help.
 - **Research:** collaborations on veterinary AI, Indonesian language models, LLM evaluation,
   or livestock data.
 - **Anything else:** speaking, mentoring, hackathons, or a conversation about an idea.

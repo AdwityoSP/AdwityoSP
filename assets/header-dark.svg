@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
 <title id="t">Adwityo Sakti Purohita</title>
-<desc id="d">Machine learning engineer and founder of StreetVet, based in Bogor, Indonesia.</desc>
+<desc id="d">Machine learning engineer, pet lover, and founder of StreetVet, based in Bogor, Indonesia.</desc>
 <style>
   .name { font: 700 58px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #E6F1EE; letter-spacing: -0.5px; }
   .role { font: 400 24px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #A9C7C1; }
@@ -26,8 +26,8 @@
 <rect width="1200" height="300" rx="16" fill="#0E2730"/>
 <text x="1136" y="64" class="place" text-anchor="end">Bogor, Indonesia</text>
 <text x="64" y="100" class="name">Adwityo Sakti Purohita</text>
-<text x="64" y="142" class="role">Machine learning engineer and founder of StreetVet</text>
-<text x="64" y="186" class="phrase first" style="animation-delay:0s">LLM systems that cite their sources</text><text x="64" y="186" class="phrase" style="animation-delay:4s">Evaluation sets and error analysis before claims</text><text x="64" y="186" class="phrase" style="animation-delay:8s">AI monitoring, governance and security on AWS</text><text x="64" y="186" class="phrase" style="animation-delay:12s">Software for veterinary clinics in Indonesia</text>
+<text x="64" y="142" class="role">Machine learning engineer, pet lover, and founder of StreetVet</text>
+<text x="64" y="186" class="phrase first" style="animation-delay:0s">LLM systems that cite their sources</text><text x="64" y="186" class="phrase" style="animation-delay:4s">Evaluation sets and error analysis before claims</text><text x="64" y="186" class="phrase" style="animation-delay:8s">AI monitoring, governance and security on AWS</text><text x="64" y="186" class="phrase" style="animation-delay:12s">Technology for animal welfare in Indonesia</text>
 <path d="M0 262 L70 262 L82 256 L94 262 L106 262 L112 269 L120 216 L128 278 L134 262 L160 262 L176 251 L194 262 L240 262 L310 262 L322 256 L334 262 L346 262 L352 269 L360 216 L368 278 L374 262 L400 262 L416 251 L434 262 L480 262 L550 262 L562 256 L574 262 L586 262 L592 269 L600 216 L608 278 L614 262 L640 262 L656 251 L674 262 L720 262 L790 262 L802 256 L814 262 L826 262 L832 269 L840 216 L848 278 L854 262 L880 262 L896 251 L914 262 L960 262 L1030 262 L1042 256 L1054 262 L1066 262 L1072 269 L1080 216 L1088 278 L1094 262 L1120 262 L1136 251 L1154 262 L1200 262" class="base"/>
 <path d="M0 262 L70 262 L82 256 L94 262 L106 262 L112 269 L120 216 L128 278 L134 262 L160 262 L176 251 L194 262 L240 262 L310 262 L322 256 L334 262 L346 262 L352 269 L360 216 L368 278 L374 262 L400 262 L416 251 L434 262 L480 262 L550 262 L562 256 L574 262 L586 262 L592 269 L600 216 L608 278 L614 262 L640 262 L656 251 L674 262 L720 262 L790 262 L802 256 L814 262 L826 262 L832 269 L840 216 L848 278 L854 262 L880 262 L896 251 L914 262 L960 262 L1030 262 L1042 256 L1054 262 L1066 262 L1072 269 L1080 216 L1088 278 L1094 262 L1120 262 L1136 251 L1154 262 L1200 262" class="trace"/>
 <path d="M0 262 L70 262 L82 256 L94 262 L106 262 L112 269 L120 216 L128 278 L134 262 L160 262 L176 251 L194 262 L240 262 L310 262 L322 256 L334 262 L346 262 L352 269 L360 216 L368 278 L374 262 L400 262 L416 251 L434 262 L480 262 L550 262 L562 256 L574 262 L586 262 L592 269 L600 216 L608 278 L614 262 L640 262 L656 251 L674 262 L720 262 L790 262 L802 256 L814 262 L826 262 L832 269 L840 216 L848 278 L854 262 L880 262 L896 251 L914 262 L960 262 L1030 262 L1042 256 L1054 262 L1066 262 L1072 269 L1080 216 L1088 278 L1094 262 L1120 262 L1136 251 L1154 262 L1200 262" class="pulse"/>
