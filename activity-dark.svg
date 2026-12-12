@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title">
+<title id="title">4,990 contributions in the last year; longest streak 33 days</title>
+<style>
+  .head { font: 600 15px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #8FB0AA; }
+  .value { font: 700 30px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #E6F1EE; }
+  .label { font: 400 14px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #8FB0AA; }
+  .note { font: 400 12px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #8FB0AA; }
+  .trace { fill: none; stroke: #4FB3A9; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round;
+           stroke-dasharray: 3000; stroke-dashoffset: 3000; animation: draw 2.4s ease-out forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  .dot { opacity: 0; animation: show 0.4s ease-out 2.4s forwards; }
+  @keyframes show { to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .trace { animation: none; stroke-dashoffset: 0; } .dot { animation: none; opacity: 1; } }
+</style>
+<rect width="1200" height="250" rx="14" fill="#0E2730"/>
+<text x="40" y="38" class="head">Activity on GitHub, most of it in private repositories</text>
+<text x="40" y="78" class="value">4,990</text><text x="40" y="102" class="label">contributions in the last year</text><text x="264" y="78" class="value">156</text><text x="264" y="102" class="label">active days</text><text x="488" y="78" class="value">33 days</text><text x="488" y="102" class="label">longest streak</text><text x="712" y="78" class="value">824</text><text x="712" y="102" class="label">contributions in the busiest week</text><text x="936" y="78" class="value">Wednesday</text><text x="936" y="102" class="label">busiest day of the week</text>
+<line x1="40" y1="128" x2="1160" y2="128" stroke="#21424C"/>
+<path d="M40.0 219.8 L61.5 219.7 L83.1 220.0 L104.6 220.0 L126.2 220.0 L147.7 220.0 L169.2 220.0 L190.8 220.0 L212.3 220.0 L233.8 220.0 L255.4 220.0 L276.9 219.9 L298.5 220.0 L320.0 220.0 L341.5 220.0 L363.1 220.0 L384.6 220.0 L406.2 220.0 L427.7 219.6 L449.2 220.0 L470.8 219.9 L492.3 218.0 L513.8 220.0 L535.4 214.6 L556.9 219.7 L578.5 219.7 L600.0 220.0 L621.5 219.9 L643.1 217.8 L664.6 215.6 L686.2 218.5 L707.7 217.0 L729.2 218.0 L750.8 217.4 L772.3 210.5 L793.8 207.8 L815.4 150.0 L836.9 205.3 L858.5 188.1 L880.0 193.8 L901.5 212.1 L923.1 211.5 L944.6 213.7 L966.2 201.4 L987.7 188.8 L1009.2 172.4 L1030.8 204.3 L1052.3 202.2 L1073.8 199.6 L1095.4 204.5 L1116.9 195.4 L1138.5 205.6 L1160.0 213.9" class="trace"/>
+<circle cx="1160.0" cy="213.9" r="4" fill="#F2B544" class="dot"/>
+<text x="1160" y="242" class="note" text-anchor="end">Contributions per week, updated 12 Dec 2026</text>
+</svg>
